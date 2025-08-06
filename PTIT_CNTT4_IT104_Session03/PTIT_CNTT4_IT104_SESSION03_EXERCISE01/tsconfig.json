@@ -1,0 +1,23 @@
+{
+  "compilerOptions": {
+    // Đầu ra
+    "outDir": "./dist",
+    // Thư mục chứa mã nguồn
+    "rootDir": "./src",
+
+    // Cấu hình môi trường
+    "target": "es2023", // Cấp độ JavaScript đầu ra (ES5, ES6, ES2020,...)
+    "module": "commonjs", // Kiểu module (commonjs, esnext,...)
+
+    // Hỗ trợ strict mode
+    "strict": true,
+
+    // Hỗ trợ module resolution
+    "moduleResolution": "node",
+
+    // Sinh sourcemaps để debug dễ
+    "sourceMap": true,
+    "removeComments": false
+  },
+  "include": ["src/**/*"]
+}
